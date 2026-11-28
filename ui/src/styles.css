@@ -1,0 +1,143 @@
+/* All component-level styles. Uses theme CSS variables only — no fixed colours. */
+
+.page-body {
+  padding: 0 1.5rem 2rem;
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+}
+
+/* ---- meta block ---- */
+.split-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary, currentColor);
+  opacity: 0.7;
+}
+
+.ef1-badge {
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.2em 0.55em;
+  border-radius: 4px;
+}
+
+.ef1-pass {
+  background: var(--color-success-subtle, rgba(34, 197, 94, 0.15));
+  color: var(--color-success, #22c55e);
+}
+
+.ef1-fail {
+  background: var(--color-danger-subtle, rgba(239, 68, 68, 0.15));
+  color: var(--color-danger, #ef4444);
+}
+
+/* ---- table ---- */
+.split-table-wrap {
+  overflow-x: auto;
+}
+
+.split-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.split-table th,
+.split-table td {
+  text-align: left;
+  padding: 0.625rem 1rem;
+  border-bottom: 1px solid var(--color-border, rgba(128, 128, 128, 0.2));
+  vertical-align: top;
+}
+
+.split-table th {
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-secondary, currentColor);
+  opacity: 0.7;
+  white-space: nowrap;
+}
+
+.col-agent {
+  white-space: nowrap;
+  font-weight: 500;
+  min-width: 7rem;
+}
+
+.col-tasks {
+  width: 100%;
+}
+
+.col-cost {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  min-width: 6rem;
+  padding-left: 2rem;
+}
+
+.task-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.task-list li {
+  background: var(--color-surface-raised, rgba(128, 128, 128, 0.08));
+  border: 1px solid var(--color-border, rgba(128, 128, 128, 0.2));
+  border-radius: 4px;
+  padding: 0.15em 0.5em;
+  font-size: 0.8125rem;
+}
+
+.no-tasks {
+  color: var(--color-text-secondary, currentColor);
+  opacity: 0.5;
+  font-style: italic;
+}
+
+/* ---- empty state ---- */
+.empty-state {
+  padding: 2rem 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.empty-title {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: var(--color-text, currentColor);
+}
+
+.empty-desc {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary, currentColor);
+  opacity: 0.7;
+}
+
+/* ---- failing pairs ---- */
+.ef1-pairs {
+  margin-top: 1rem;
+  font-size: 0.8125rem;
+  color: var(--color-danger, #ef4444);
+}
+
+.ef1-pairs ul {
+  margin: 0.4rem 0 0 1.25rem;
+  padding: 0;
+}

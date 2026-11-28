@@ -1,0 +1,42 @@
+{
+  "name": "cleaver-fair-split",
+  "version": "0.1.0",
+  "displayName": "Fair Split",
+  "description": "Collect effort costs from each crew agent, run a round-robin fair-division split via Cleaver, and display each agent's assigned tasks, total cost, and EF1 result.",
+  "author": "zenyaa07",
+  "license": "MIT",
+  "tags": ["fairness", "tasks", "split", "planning"],
+  "highlights": [
+    "Collects cost estimates from every named agent in one conversation",
+    "Calls the Cleaver round_robin tool — no fairness logic duplicated here",
+    "Shows each agent's bundle, total cost, and EF1 (envy-free up to one task) pass/fail",
+    "Live dashboard table updates after every split run",
+    "Zero external dependencies beyond Cleaver"
+  ],
+  "agents": ["agents/splitter.json"],
+  "skills": ["skills/fair-split"],
+  "mcpServers": {
+    "cleaver-fair": {
+      "type": "node",
+      "command": "node",
+      "args": ["C:/Users/user/Personal Projects/cleaver/mcp/server.js"]
+    }
+  },
+  "permissions": {
+    "api": ["/api/status", "/api/apps/cleaver-fair-split"]
+  },
+  "ui": {
+    "entry": "dist/index.js",
+    "pages": [
+      {
+        "route": "/apps/cleaver-fair-split",
+        "label": "Fair Split",
+        "icon": "Scissors"
+      }
+    ]
+  },
+  "setup": {
+    "onInstall": "cd ui && npm install && npm run build",
+    "onUpdate": "cd ui && npm install && npm run build"
+  }
+}
