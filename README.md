@@ -16,7 +16,7 @@ A Kiro Crew app that splits tasks fairly across agents using the [Cleaver](https
 
 - Kiro Crew installed and running
 - Node.js 18+
-- [Cleaver](https://github.com/zenyaa07/cleaver) cloned locally at `C:/Users/user/Personal Projects/cleaver` (the MCP server is at `mcp/server.js` inside that repo)
+- [Cleaver](https://github.com/zenyaa07/cleaver) cloned anywhere on your machine. Then open `app.json` and set the MCP server `args` to the **absolute** path of `mcp/server.js` in your clone (a relative path breaks, because installing the app copies its folder).
 
 ### Steps
 
